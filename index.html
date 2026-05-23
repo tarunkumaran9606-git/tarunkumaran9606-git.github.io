@@ -1,59 +1,395 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-    <title>Tarunkumaran Portfolio</title>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tarunkumaran | Embedded Systems Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0f172a;
+    color:white;
+    line-height:1.6;
+}
+
+/* NAVBAR */
+
+nav{
+    position:sticky;
+    top:0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background:#111827;
+    z-index:1000;
+}
+
+nav h1{
+    color:#38bdf8;
+    font-size:28px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* HERO SECTION */
+
+.hero{
+    height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h2{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero span{
+    color:#38bdf8;
+}
+
+.hero p{
+    max-width:700px;
+    color:#94a3b8;
+    margin-bottom:30px;
+    font-size:18px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:14px 28px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.primary-btn{
+    background:#38bdf8;
+    color:black;
+}
+
+.secondary-btn{
+    border:2px solid #38bdf8;
+    color:#38bdf8;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+/* SECTION */
+
+section{
+    padding:90px 10%;
+}
+
+.section-title{
+    font-size:38px;
+    color:#38bdf8;
+    margin-bottom:40px;
+}
+
+/* CARD */
+
+.card{
+    background:#1e293b;
+    padding:35px;
+    border-radius:20px;
+    margin-bottom:25px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+/* SKILLS */
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.skill{
+    background:#334155;
+    padding:12px 20px;
+    border-radius:12px;
+}
+
+/* PROJECTS */
+
+.project-title{
+    font-size:26px;
+    margin-bottom:15px;
+}
+
+.project-link{
+    display:inline-block;
+    margin-top:15px;
+    text-decoration:none;
+    color:#38bdf8;
+    font-weight:600;
+}
+
+/* CONTACT */
+
+.contact p{
+    margin-bottom:12px;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#111827;
+    color:#94a3b8;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero h2{
+    font-size:40px;
+}
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero-buttons{
+    justify-content:center;
+}
+
+}
+
+</style>
+
 </head>
 
 <body>
 
-    <h1>TARUNKUMARAN P</h1>
+<!-- NAVBAR -->
 
-    <h2>Embedded Systems & IoT Enthusiast</h2>
+<nav>
 
-    <p>
-        Final-year EEE student interested in Embedded Systems,
-        IoT, ESP32 projects, and hardware-software integration.
-    </p>
+<h1>TK</h1>
 
-    <hr>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
 
-    <h2>Projects</h2>
+</nav>
 
-    <h3>Covert Command System</h3>
+<!-- HERO -->
 
-    <p>
-        Gesture-controlled wireless communication system using
-        ESP32, LoRa, and MPU6050.
-    </p>
+<div class="hero">
 
-    <a href="PASTE_YOUR_GITHUB_LINK_HERE">
-        View Project
-    </a>
+<h2>
+Hi, I'm <span>Tarunkumaran</span>
+</h2>
 
-    <hr>
+<p>
+Final-year Electrical and Electronics Engineering student passionate about Embedded Systems, IoT, wireless communication, and hardware-software integration.
+</p>
 
-    <h2>Skills</h2>
+<div class="hero-buttons">
 
-    <ul>
-        <li>ESP32</li>
-        <li>Embedded C</li>
-        <li>UART</li>
-        <li>SPI</li>
-        <li>I2C</li>
-        <li>LoRa</li>
-    </ul>
+<a class="btn primary-btn"
+href="PASTE_RESUME_LINK_HERE">
+View Resume
+</a>
 
-    <hr>
+<a class="btn secondary-btn"
+href="https://github.com/tarunkumaran9606-git">
+GitHub
+</a>
 
-    <h2>Resume</h2>
+</div>
 
-    <p>Add your resume PDF later here.</p>
+</div>
 
-    <hr>
+<!-- ABOUT -->
 
-    <h2>Contact</h2>
+<section id="about">
 
-    <p>Email: tarunkumaran9606@gmail.com</p>
+<h2 class="section-title">
+About Me
+</h2>
+
+<div class="card">
+
+<p>
+I am an Embedded Systems and IoT enthusiast focused on building practical electronics projects using ESP32, LoRa, and sensor integration technologies. My interests include wireless communication systems, real-time embedded applications, and hardware-software integration.
+</p>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2 class="section-title">
+Technical Skills
+</h2>
+
+<div class="skills">
+
+<div class="skill">ESP32</div>
+<div class="skill">Embedded C</div>
+<div class="skill">LoRa</div>
+<div class="skill">UART</div>
+<div class="skill">SPI</div>
+<div class="skill">I2C</div>
+<div class="skill">RTOS</div>
+<div class="skill">Arduino IDE</div>
+<div class="skill">GitHub</div>
+<div class="skill">CAN</div>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2 class="section-title">
+Projects
+</h2>
+
+<div class="card">
+
+<h3 class="project-title">
+Covert Command System
+</h3>
+
+<p>
+Gesture-controlled wireless communication system developed using ESP32, LoRa modules, and MPU6050 sensors for covert command transmission and long-range embedded communication applications.
+</p>
+
+<a class="project-link"
+href="PASTE_GITHUB_PROJECT_LINK_HERE">
+
+View GitHub Repository →
+
+</a>
+
+</div>
+
+<div class="card">
+
+<h3 class="project-title">
+Wearable Health Monitoring System
+</h3>
+
+<p>
+Currently developing a wearable health-monitoring system using ESP32 and MAX30102 for real-time physiological parameter monitoring and embedded sensor interfacing.
+</p>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2 class="section-title">
+Contact
+</h2>
+
+<div class="card contact">
+
+<p>
+📧 Email:
+<a href="mailto:tarunkumaran9606@gmail.com">
+tarunkumaran9606@gmail.com
+</a>
+</p>
+
+<p>
+💼 LinkedIn:
+<a href="https://linkedin.com/in/tarunkumaran9606/">
+linkedin.com/in/tarunkumaran9606/
+</a>
+</p>
+
+<p>
+💻 GitHub:
+<a href="https://github.com/tarunkumaran9606-git">
+github.com/tarunkumaran9606-git
+</a>
+</p>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+© 2026 Tarunkumaran P | Embedded Systems Portfolio
+</p>
+
+</footer>
 
 </body>
 </html>
